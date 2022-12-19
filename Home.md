@@ -17,8 +17,10 @@
 Welcome to the sample-writing wiki!
 Drop an email here:
 [yash.goswami91@gmail.com is the email id](mailto:yash.goswami91@gmail.com)
-`<div>
+Replace ID with the video id for thumbnail image
+https://img.youtube.com/vi/ID/maxresdefault.jpg
+<div>
 <a href="https://www.youtube.com/watch?v=VuG7ge_8I2Y">
-<img src="https://www.youtube.com/watch?v=VuG7ge_8I2Y" alt="youtube video"/>
+<img src="https://img.youtube.com/vi/VuG7ge_8I2Y/maxresdefault.jpg" alt="youtube video"/>
 </a>
-</div>`
+</div>
